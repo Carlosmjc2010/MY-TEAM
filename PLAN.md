@@ -481,7 +481,7 @@ Cualquiera de ellas se puede activar después en la plantilla.
 2. **GitHub:** se usa el repo existente `Carlosmjc2010/MY-TEAM` (**hoy es PÚBLICO**: ver la sección 11).
 3. **Imágenes públicas:** se usa el **servidor de Chatwoot**. Las imágenes se suben a una carpeta `/media` que se publica por HTTPS y se borran después de publicar. TikTok exige verificar ese dominio.
 4. **Tope diario: US$5.** Aviso al 80 % y pausa total al 100 %.
-5. **Modelo:** Claude Opus 5.5 por defecto en todos los agentes (opción A, ~US$1–2 por día, dentro del tope). Se cambia por agente con el campo `modelo:` de la plantilla.
+5. **Modelo:** Claude Opus 5.5 por defecto en todos los agentes (opción A, ~US$1–2 por día, dentro del tope). Se cambia por agente con el campo `modelo:` de la plantilla. **Fable queda para más adelante**, cuando ANDES WEB genere ingresos. La opción sugerida será Fable en Jurado, Analista de negocio y Supervisor, por unos +US$5–10 al mes.
 6. **Precios en Atención:** envía el catálogo oficial y nunca escribe montos.
 7. **Avisos:** al panel y como notificación de Windows.
 8. **Registro automático: los agentes registran todo, tú no tienes que anotar nada.** Para que la XP siga siendo real y nadie se califique a sí mismo:
